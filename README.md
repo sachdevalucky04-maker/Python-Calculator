@@ -1,4 +1,4 @@
-Here is a clean and professional **README.md** file you can upload to GitHub for your Python Calculator project 👇
+
 
 ---
 
@@ -94,4 +94,3 @@ GitHub: [https://github.com/sachdevalucky04-maker](https://github.com/sachdevalu
 
 ---
 
-If you want, send me your calculator code and I’ll customize this README exactly according to your project (like if you used functions, loops, menu system, etc.).
